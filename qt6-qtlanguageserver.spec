@@ -7,6 +7,8 @@
 # Conditional build:
 # -- build targets
 %bcond_without	doc				# Documentation
+# -- features
+%bcond_without	pch				# pch (pre-compiled headers) in qmake
 # -- build system
 %bcond_with	samurai				# use ninja instead of samurai
 
